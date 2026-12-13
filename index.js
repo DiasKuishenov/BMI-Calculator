@@ -21,8 +21,8 @@ app.get("/", (req, res) => {
 });
 
 app.post("/calculate-bmi", (req, res) => {
-    const weight = Number(req.body.weight);
-    const height = Number(req.body.height);
+    const weight = Number(req.body?.weight);
+    const height = Number(req.body?.height);
 
     if (!Number.isFinite(weight) || !Number.isFinite(height) ||
         weight <= 0 || height <= 0) {
