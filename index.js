@@ -32,7 +32,7 @@ app.post("/calculate-bmi", (req, res) => {
     const bmi = weight / (height ** 2);
 
     if (!Number.isFinite(bmi) || bmi <= 0) {
-    return showResult(res, "Invalid BMI result", "error", 400);
+        return showResult(res, "Invalid BMI result", "error", 400);
 }
 
     let category;
