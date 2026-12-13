@@ -5,7 +5,7 @@ const app = express();
 
 function showResult(res, message, color, status = 200) {
     const html = fs.readFileSync(__dirname + "/index.html", "utf8");
-    const result = `<div class="result ${color}">${message}</div>`;
+    const result = `<div class="result ${color}" role="status">${message}</div>`;
 
     res.status(status).send(html.replace("<!-- RESULT -->", result));
 }
